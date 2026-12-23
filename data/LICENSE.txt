@@ -1,0 +1,6 @@
+Copyright 2026 Da Lin, Yi Zha, Shuting Wu, Yimeng Li and Yu Zhang.
+The benchmark data in this folder and the root coverage.csv are licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+Credit the creators and source, link to the license and indicate changes.
+Source https://github.com/seefreewind/periodic-transport-decisions

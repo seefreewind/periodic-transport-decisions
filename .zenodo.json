@@ -1,0 +1,35 @@
+{
+  "title": "Grid-dependent decisions about temporal averaging in periodic transport simulations — code and benchmark data",
+  "creators": [
+    {
+      "name": "Lin, Da",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Zha, Yi",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Wu, Shuting",
+      "affiliation": "Wenzhou Medical University"
+    },
+    {
+      "name": "Li, Yimeng",
+      "affiliation": "Wenzhou Medical University"
+    },
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University",
+      "orcid": "0000-0001-8579-3692"
+    }
+  ],
+  "description": "Finite-volume transport solvers, sampled receptor histories, component timings and analysis scripts for grid-dependent model decisions in double gyres and switching rolls. Code is licensed under MIT. Data in data/ and coverage.csv are licensed under CC BY 4.0.",
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": [
+    "advection-diffusion",
+    "temporal averaging",
+    "numerical verification",
+    "adjoint methods"
+  ]
+}
